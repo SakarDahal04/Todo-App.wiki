@@ -23,7 +23,7 @@ Welcome to the Todo-App wiki!
     </div>
 ```
 
-    This is stored in the form in the dictionary and sent back to the update_task.html file
+This is stored in the form in the dictionary and sent back to the update_task.html file
 
 3. Inside of update_task.html file, we can extract those elements like:
         form.title  --> django docs learning
