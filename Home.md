@@ -11,8 +11,7 @@ Welcome to the Todo-App wiki!
     The Id is extracted and the form is made with the data prefilled.
     This is sent back to update_task.html file which contains just the form fields
     This form fields will contain the required content which was stored in the database as:
-    
-`
+```
 <div>
         <label for="id_title">Title:</label>
         <input type="text" name="title" value="django docs learning" class="form-control" placeholder="Add new task..." required id="id_title">
@@ -22,7 +21,7 @@ Welcome to the Todo-App wiki!
         <label for="id_status">Status:</label>
         <input type="checkbox" name="status" class="form-check-input" id="id_status" checked>
     </div>
-`
+```
 
     This is stored in the form in the dictionary and sent back to the update_task.html file
 
