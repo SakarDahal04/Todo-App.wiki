@@ -12,7 +12,7 @@ Welcome to the Todo-App wiki!
     This is sent back to update_task.html file which contains just the form fields
     This form fields will contain the required content which was stored in the database as:
 ```
-<div>
+    <div>
         <label for="id_title">Title:</label>
         <input type="text" name="title" value="django docs learning" class="form-control" placeholder="Add new task..." required id="id_title">
     </div>
@@ -32,6 +32,7 @@ Welcome to the Todo-App wiki!
 
     On the basis of these, the form is created. The HTML file will then look like:
 
+```
     <input type="hidden" name="csrfmiddlewaretoken" value="FN32zRglW6tekq0IivM0aXcU1ixh2lVrkjY4WbtPJb5ORtfhyDzRjoifwnvusng9">
     <div class="mb-3">
     <label for="id_title" class="form-label" style="width:100%; color: red;">Title:</label>
@@ -43,12 +44,18 @@ Welcome to the Todo-App wiki!
     </div>
     <input type="hidden" name="task_id" value="8">
     <button type="submit" class="btn btn-primary">Update</button>
+```
 
 4. The HTML file i.e update_task.html will be sent back to the fetch request which is then extracted in the text format as
-        return response.text()
+```
+return response.text()
+```
+
 
 5. The obtained html will be passed inside the <form> element inside of the modal by targetting the element:
-            document.getElementById("edit-task-form").innerHTML = html;
+```
+document.getElementById("edit-task-form").innerHTML = html;
+```
 
 6. When the user edits and submits the form, it will then make the POST request to the update_task function.
     This updates the task in the database.
@@ -63,7 +70,9 @@ Welcome to the Todo-App wiki!
     Here we don't need the separate file as we don't have to edit anything
 
 3. Set the action for the form submission:
-        deleteForm.action = `/delete_task/${taskId}/`;
+```
+deleteForm.action = `/delete_task/${taskId}/`;
+```
 
 4. This will setup the modal. Then show up the modal by accessing the modal by the id.
 
